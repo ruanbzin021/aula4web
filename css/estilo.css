@@ -1,0 +1,60 @@
+#total {
+    width: 98%;
+    max-width: 980px;
+    margin: auto;
+    height: auto;
+}
+
+#topo {
+    width: 100%;
+    height: auto;
+    float: left;
+    background-color: rgb(255, 235, 205);
+    border-radius: 20px;
+
+}
+
+#logo {
+    width: 204px;
+    height: 84px;
+    margin: 18px auto;
+}
+
+#menu {
+    width: 100%;
+    height: auto;
+    background: linear-gradient(to right, #16020283, #dcdcdcaf);
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 15px 15px 0 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#menu a {
+    display: inline-block;
+    margin: 0 15px;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #333;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#menu a:hover {
+    background-color: #d45928ea;
+    color: white;
+    border-color: #ff0000;
+    transform: scale(1.05);
+}
+
+#banner {
+    width: 100%;
+    margin: auto;
+}
